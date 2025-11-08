@@ -1,0 +1,10 @@
+[package]
+name = "cosmos_wallet_gen"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cosmos-client = "0.1.9"
+bip39 = "2.0"
+rand = "0.8"
+tokio = { version = "1", features = ["full"] }
