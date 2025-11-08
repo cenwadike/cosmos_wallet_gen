@@ -22,5 +22,5 @@ Generated wallets can be imported on other wallets.
 ### Run project
 
 ```bash
-    cargo run 10
+    cargo run -- 20 cosmos uatom
 ```
